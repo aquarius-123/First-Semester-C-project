@@ -1,0 +1,7 @@
+Hunza|First Class|First Class|3|450090.000000
+Skardu|Business Class|Business Class|2|601600.000000
+Hunza|First Class|First Class|2|752000.000000
+multan|Business|Business|3|92400.000000
+peshawar|First Class|First Class|3|220500.000000
+Islamabad|First Class|First Class|5|145000.000000
+Lahore|Business Class|Economy Class|4|166500.000000
